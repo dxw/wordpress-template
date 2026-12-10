@@ -14,7 +14,7 @@
         {
             "name": "redis-cache",
             "src": "git@github.com:dxw-wordpress-plugins/redis-cache",
-            "revision": "b74e21030d6deb40ea547c35bb16a3c377ccb723"
+            "revision": "c76b2628f94fbe1c9b565f96112b34d6d79ffb1e"
         }
     ]
 }
