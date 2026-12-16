@@ -1,5 +1,5 @@
 {
-    "hash": "657a8edcb34f83b9bc116548c288ca84e4cdcc07",
+    "hash": "741ec500873ae33811ebaed0f9a785600e462bef",
     "plugins": [
         {
             "name": "advanced-custom-fields-pro",
@@ -15,6 +15,11 @@
             "name": "redis-cache",
             "src": "git@github.com:dxw-wordpress-plugins/redis-cache",
             "revision": "c76b2628f94fbe1c9b565f96112b34d6d79ffb1e"
+        },
+        {
+            "name": "stream",
+            "src": "git@github.com:dxw-wordpress-plugins/stream",
+            "revision": "ee82feefaaee325d7644c39ea7f6aa7e9992c450"
         }
     ]
 }
